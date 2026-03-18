@@ -1,0 +1,12 @@
+/env
+.env
+/extraction_output
+/output_layouts
+/sample_pdfs
+/chroma_db
+generate_layout.py
+test_chroma.py
+chat.py
+Architecture - Pulse LITE excalidraw.excalidraw
+Architecture.svg
+.DS_Store

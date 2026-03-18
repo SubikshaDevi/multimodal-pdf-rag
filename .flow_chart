@@ -1,0 +1,12 @@
+1. Create 2 folders:  
+INPUT_FOLDER = "sample_pdfs" <--- Add the pdf's to extract
+OUTPUT_FOLDER = "output_layouts"
+
+2. Run pulse_lite_extractor.py
+this extracts the data (text, tables, images) from pdf, sample of a pdf extraction is final_output.md (This code extracts and saves the extracted content in markdown(md) file)
+
+3. Run ingest_to_chromadb.py
+This inserts the data(markdown file content) into chromadb (vector db)
+Needs AWS credentials
+
+4. Run app.py
